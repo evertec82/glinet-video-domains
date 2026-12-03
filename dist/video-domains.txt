@@ -20,6 +20,8 @@ ads-twitter.com
 ads.youtube.com
 advancediddetection.com
 adventuresbydisney.com
+ai.meta.com
+aidemos.meta.com
 aiv-cdn.net
 aiv-delivery.net
 amazonprimevideo.cn
@@ -921,6 +923,7 @@ twttr.com
 twttr.net
 twvid.com
 us-west-2.amazonaws.com
+vibes.ai
 viewpointsfromfacebook.com
 vine.co
 wa.me
